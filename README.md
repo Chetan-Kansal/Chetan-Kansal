@@ -14,8 +14,6 @@ Right now I'm mostly working on [Kuber](https://github.com/Chetan-Kansal/Kuber),
 
 In summer 2026 I built Aurex for a freight transport company: a billing and invoicing app that replaced their paper invoices. They use it every day. It's a paid client project, so the code stays private.
 
-I've also had a fix merged into Microsoft's Python driver for SQL Server ([mssql-python#384](https://github.com/microsoft/mssql-python/pull/384)): I removed dead decimal-separator code and added regression tests.
-
 Some other things I've made:
 
 - [MAAS](https://github.com/Chetan-Kansal/MAAS): turns an old laptop into a private AI server you can switch off from your phone (C++)
